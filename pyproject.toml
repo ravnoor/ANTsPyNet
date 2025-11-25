@@ -21,7 +21,7 @@ classifiers = [
 ]
 dependencies = [
     "numpy",
-    "tensorflow>=2.11,<=2.18",
+    "tensorflow>=2.11,<=2.19",
 #    "keras<3",
     "antspyx>=0.6.1",
     "scikit-learn",
